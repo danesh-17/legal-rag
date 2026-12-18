@@ -1,0 +1,26 @@
+SYNTHETIC SAMPLE DOCUMENT - FICTIONAL CASE - NOT REAL LAW AND NOT CITABLE
+
+RIDGELINE FREIGHT CO. v. HARBORPEAK TERMINALS, INC.
+No. 21-CV-0417 (Fictional Superior Court, 2022)
+
+OPINION
+
+This fictional opinion is provided only to demonstrate citation checking in a research tool. Plaintiff Ridgeline Freight Co. sued Defendant Harborpeak Terminals, Inc. after cargo was damaged at Defendant's terminal. Defendant relied on a clause in the parties' services contract capping its liability at the fees paid in the preceding twelve months.
+
+I. Background
+
+The parties are sophisticated commercial entities that negotiated the contract at arm's length with the assistance of counsel. The damage occurred when Defendant's employees left a loading bay unattended for several hours contrary to Defendant's own written safety procedures. Plaintiff's losses exceeded the contractual cap by a substantial margin.
+
+II. Discussion
+
+A. Enforceability of liability caps
+
+We hold that a contractual cap on liability is enforceable between sophisticated commercial parties, but it will not shield a party from liability for gross negligence. Parties are free to allocate risk by contract, and courts should not rewrite that allocation merely because a loss turns out to be larger than anticipated.
+
+B. Gross negligence
+
+Gross negligence is conduct that constitutes an extreme departure from the standard of care, or a reckless indifference to the rights of others. Public policy does not permit a party to insulate itself in advance from the consequences of such conduct. Whether Defendant's conduct met this standard is a question of fact that cannot be resolved on summary judgment.
+
+III. Conclusion
+
+The limitation clause is enforceable as a general matter. The motion for summary judgment is denied as to the claim of gross negligence, and the case is remanded for trial on that question alone.

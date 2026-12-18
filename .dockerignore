@@ -1,0 +1,8 @@
+.venv
+.env
+users.json
+data/*.sqlite
+__pycache__
+.git
+tests
+evals

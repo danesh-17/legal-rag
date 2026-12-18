@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legal research assistant</title>
+<style>
+  :root { --bg:#fafaf8; --fg:#1c1c1a; --muted:#6b6b66; --line:#deded8; --card:#fff; --accent:#1f4e79; --warn:#8a5a00; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#161615; --fg:#ececea; --muted:#9a9a94; --line:#33332f; --card:#1f1f1d; --accent:#7fb2e0; --warn:#e0b060; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 system-ui, sans-serif; }
+  main { max-width: 820px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 1.35rem; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 20px; font-size: .9rem; }
+  label { display:block; font-size:.8rem; color:var(--muted); margin: 12px 0 4px; }
+  input, textarea, select { width:100%; padding:10px; border:1px solid var(--line); border-radius:8px;
+    background:var(--card); color:var(--fg); font: inherit; }
+  textarea { min-height: 90px; resize: vertical; }
+  .row { display:flex; gap:12px; flex-wrap:wrap; } .row > div { flex:1; min-width: 160px; }
+  button { margin-top:14px; padding:10px 18px; border:0; border-radius:8px; background:var(--accent);
+    color:#fff; font: inherit; cursor:pointer; } button:disabled { opacity:.6; cursor:wait; }
+  .status { margin-top:24px; font-size:.85rem; color:var(--muted); }
+  .claim { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; margin-top:12px; }
+  .cite { margin-top:8px; padding-left:12px; border-left:3px solid var(--accent); font-size:.88rem; }
+  .cite .src { color:var(--accent); font-weight:600; } .cite q { display:block; margin-top:2px; }
+  details { margin-top:6px; font-size:.82rem; color:var(--muted); } details p { white-space:pre-wrap; }
+  .warn { color: var(--warn); } .err { color:#b00020; }
+  .note { margin-top:28px; font-size:.78rem; color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Legal research assistant</h1>
+  <p class="sub">Answers cite the firm's documents. Every quote is checked against its source before it is shown.</p>
+
+  <label for="key">API key</label>
+  <input id="key" type="password" autocomplete="off" placeholder="Your API key">
+
+  <label for="q">Question</label>
+  <textarea id="q" placeholder="e.g. What does the agreement say about assignment on a change of control?"></textarea>
+
+  <div class="row">
+    <div><label for="type">Document type (optional)</label>
+      <select id="type"><option value="">Any</option><option>contract</option><option>case_law</option>
+      <option>statute</option><option>memo</option></select></div>
+    <div><label for="matter">Matter ID (optional)</label><input id="matter" placeholder="e.g. M-2024-001"></div>
+  </div>
+  <button id="go">Ask</button>
+
+  <div id="out"></div>
+  <p class="note">Research aid only. A lawyer must review all output before it is relied on.</p>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+$("go").onclick = async () => {
+  const out = $("out"); const btn = $("go");
+  btn.disabled = true; out.innerHTML = '<p class="status">Searching and verifying…</p>';
+  try {
+    const res = await fetch("/ask", { method: "POST",
+      headers: {"Content-Type": "application/json", "X-API-Key": $("key").value},
+      body: JSON.stringify({question: $("q").value, doc_type: $("type").value || null, matter_id: $("matter").value || null}) });
+    if (res.status === 401) throw new Error("Invalid API key");
+    if (!res.ok) throw new Error("Request failed (" + res.status + ")");
+    const r = await res.json();
+    let html = `<p class="status">Status: <b>${esc(r.status)}</b> · attempts: ${r.attempts}</p>`;
+    r.claims.forEach((c, i) => {
+      html += `<div class="claim"><b>${i + 1}.</b> ${esc(c.text)}`;
+      c.citations.forEach((x) => {
+        const loc = [x.section, x.page ? "p." + x.page : ""].filter(Boolean).join(", ");
+        html += `<div class="cite"><span class="src">${esc(x.doc_title)}</span> <span>${esc(loc)}</span>
+          <q>“${esc(x.quote)}”</q>
+          <details><summary>Show full passage</summary><p>${esc(x.passage)}</p></details></div>`;
+      });
+      html += `</div>`;
+    });
+    if (r.rejected.length) html += `<p class="warn">${r.rejected.length} draft claim(s) were rejected because they could not be verified.</p>`;
+    if (r.gaps) html += `<p class="status">Gaps: ${esc(r.gaps)}</p>`;
+    out.innerHTML = html;
+  } catch (e) { out.innerHTML = `<p class="err">${esc(e.message)}</p>`; }
+  btn.disabled = false;
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+SYNTHETIC SAMPLE DOCUMENT - FICTIONAL PARTIES AND TERMS - NOT A REAL CONTRACT
+
+MASTER SERVICES AGREEMENT
+
+This Master Services Agreement (the "Agreement") is entered into as of March 1, 2024 between Northwind Analytics, Inc., a Delaware corporation ("Supplier"), and Harbor Peak Logistics LLC, a Delaware limited liability company ("Customer"). Both are fictional entities used only to demonstrate this software.
+
+1. Services
+
+Supplier shall provide the data analytics and reporting services described in each Statement of Work (the "Services"). Each Statement of Work shall identify the deliverables, the schedule, and the personnel assigned. Supplier shall perform the Services in a professional and workmanlike manner consistent with generally accepted industry standards.
+
+2. Fees and Payment
+
+Customer shall pay the fees set out in each Statement of Work. Supplier shall invoice Customer monthly in arrears, and Customer shall pay each undisputed invoice within thirty (30) days of receipt. Overdue amounts accrue interest at one percent (1%) per month. Customer may withhold amounts disputed in good faith provided it notifies Supplier in writing within fifteen (15) days of receipt of the invoice.
+
+3. Term and Termination
+
+This Agreement begins on the Effective Date and continues for an initial term of three (3) years. Either party may terminate this Agreement for convenience upon ninety (90) days' prior written notice. Either party may terminate this Agreement immediately upon written notice if the other party materially breaches this Agreement and fails to cure the breach within thirty (30) days after receiving notice of it.
+
+4. Intellectual Property
+
+Customer owns all data it provides to Supplier. Supplier owns all pre-existing tools, models and methods, and grants Customer a non-exclusive, perpetual licence to use any deliverables for its internal business purposes. Work product created specifically for Customer under a Statement of Work is owned by Customer upon full payment.
+
+5. Indemnification
+
+Supplier shall indemnify Customer against third-party claims alleging that the Services infringe intellectual property rights. Customer shall indemnify Supplier against third-party claims arising from Customer's use of the Services in breach of this Agreement. The indemnified party shall give prompt written notice of any claim and reasonable cooperation in its defence.
+
+6. Confidentiality
+
+Each party shall keep the other party's Confidential Information strictly confidential and use it only to perform or receive the Services. These obligations survive for five (5) years after termination of this Agreement. Confidential Information does not include information that is public through no fault of the receiving party.
+
+7. Limitation of Liability
+
+Each party's total aggregate liability under this Agreement shall not exceed the fees paid or payable in the twelve (12) months preceding the claim. The foregoing cap does not apply to liability arising from gross negligence, willful misconduct, or breach of Section 6 (Confidentiality). Neither party is liable for indirect, special or consequential damages.
+
+8. Assignment and Change of Control
+
+Neither party may assign this Agreement without the prior written consent of the other party, except that either party may assign this Agreement to an Affiliate. A change of control of Supplier shall be deemed an assignment requiring Customer's prior written consent. Any purported assignment in breach of this Section is void.
+
+9. Governing Law and Disputes
+
+The laws of the State of Delaware govern this Agreement, without regard to conflict of laws principles. The parties shall first attempt to resolve any dispute through good-faith negotiation between senior executives for thirty (30) days. Any dispute not so resolved shall be brought exclusively in the state or federal courts located in Delaware.

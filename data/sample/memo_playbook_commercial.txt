@@ -1,0 +1,21 @@
+SYNTHETIC SAMPLE DOCUMENT - FICTIONAL FIRM MEMO
+
+INTERNAL MEMORANDUM: COMMERCIAL CONTRACT PLAYBOOK (MATTER M-2024-001)
+
+This memo records the firm's standard negotiating positions for services agreements on this matter. It is fictional and exists only to demonstrate internal knowledge search.
+
+1. Indemnification
+
+Our standard position is that the indemnification obligation should be uncapped for third-party intellectual property claims. Mutual indemnities are acceptable where the customer is a sophisticated party. Any indemnity should require prompt notice and give the indemnifying party control of the defence.
+
+2. Termination
+
+Termination for convenience should require no less than sixty (60) days' notice. A cure period of thirty (30) days for material breach is acceptable. We should resist any termination right that is exercisable by only one side without cause.
+
+3. Limitation of Liability
+
+The cap should be no lower than twelve (12) months of fees. Carve-outs from the cap must include gross negligence, willful misconduct and breach of confidentiality. Any proposal to cap liability below twelve months of fees requires partner approval.
+
+4. Assignment
+
+Change of control provisions deserve scrutiny in every deal. We prefer that a change of control not be deemed an assignment, or at minimum that consent may not be unreasonably withheld.

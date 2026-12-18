@@ -1,0 +1,13 @@
+[
+  {"path": "msa_northwind_harborpeak.txt", "title": "Master Services Agreement (Northwind / Harbor Peak)",
+   "doc_type": "contract", "matter_id": "M-2024-001", "client_id": "C-100", "visibility": "restricted"},
+  {"path": "opinion_ridgeline_v_harborpeak.txt", "title": "Ridgeline Freight v. Harborpeak Terminals (fictional)",
+   "doc_type": "case_law", "visibility": "public"},
+  {"path": "memo_playbook_commercial.txt", "title": "Commercial Contract Playbook Memo",
+   "doc_type": "memo", "matter_id": "M-2024-001", "client_id": "C-100", "visibility": "restricted"},
+  {"path": "memo_settlement_strategy_walled.txt", "title": "Settlement Strategy Memo (walled)",
+   "doc_type": "memo", "matter_id": "M-2024-001", "client_id": "C-100", "visibility": "restricted",
+   "walled_users": ["bob"]},
+  {"path": "vendor_agreement_other_matter.txt", "title": "Vendor Supply Agreement (Summit Ridge / Coastline)",
+   "doc_type": "contract", "matter_id": "M-2024-002", "client_id": "C-200", "visibility": "restricted"}
+]

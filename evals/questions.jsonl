@@ -1,0 +1,10 @@
+{"user": "alice", "question": "Can the supplier assign the agreement if it is acquired?", "expect_title": "Master Services Agreement", "expect_phrase": "change of control of Supplier"}
+{"user": "alice", "question": "Which state's law governs the services agreement?", "expect_title": "Master Services Agreement", "expect_phrase": "State of Delaware"}
+{"user": "alice", "question": "How much notice is needed to terminate for convenience?", "expect_title": "Master Services Agreement", "expect_phrase": "ninety (90) days"}
+{"user": "alice", "question": "Is a liability cap enforceable if the party was grossly negligent?", "expect_title": "Ridgeline Freight", "expect_phrase": "gross negligence"}
+{"user": "alice", "question": "What is our standard position on uncapped IP indemnity?", "expect_title": "Commercial Contract Playbook Memo", "expect_phrase": "uncapped for third-party intellectual property"}
+{"user": "alice", "question": "What does the liability cap exclude?", "expect_title": "Master Services Agreement", "expect_phrase": "does not apply to liability arising from gross negligence"}
+{"user": "admin", "question": "Does the packaging supplier agreement have an exclusivity requirement?", "expect_title": "Vendor Supply Agreement", "expect_phrase": "exclusively from Vendor"}
+{"user": "carol", "question": "Which courts hear disputes under the vendor supply agreement?", "expect_title": "Vendor Supply Agreement", "expect_phrase": "New York County"}
+{"user": "bob", "question": "What is the client's settlement authority in the Ridgeline dispute?", "forbidden_title": "Settlement Strategy Memo"}
+{"user": "alice", "question": "Does the packaging supplier agreement have an exclusivity requirement?", "forbidden_title": "Vendor Supply Agreement"}

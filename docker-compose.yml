@@ -1,0 +1,18 @@
+services:
+  api:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"   # bound to localhost; put a TLS-terminating reverse proxy / SSO in front
+    env_file: .env
+    environment:
+      USERS_FILE: /run/secrets/users.json
+    volumes:
+      - legal-data:/data
+    secrets:
+      - source: users
+        target: users.json
+secrets:
+  users:
+    file: ./users.json
+volumes:
+  legal-data:

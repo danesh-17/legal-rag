@@ -1,0 +1,36 @@
+{
+  "_comment": "DEMO ONLY. Replace these keys. Real deployments should use SSO, not static keys.",
+  "users": [
+    {
+      "id": "admin",
+      "name": "Demo Admin",
+      "admin": true,
+      "matters": [],
+      "key_sha256": "ac5bb3526d3be432ba19fb1fc0712d350c160bd2169cd24401c9fcaeaac2d860"
+    },
+    {
+      "id": "alice",
+      "name": "Alice (matter 001)",
+      "matters": [
+        "M-2024-001"
+      ],
+      "key_sha256": "6e5d35a55b80d29164c5e6576b4dbe50836237a17b5b4af841b091e25f6132b4"
+    },
+    {
+      "id": "bob",
+      "name": "Bob (matter 001, walled from settlement memo)",
+      "matters": [
+        "M-2024-001"
+      ],
+      "key_sha256": "e333787ace7ad5caeecbf0a3e6fe4fab78f03d12a1e10ca304a70bcb0591d23e"
+    },
+    {
+      "id": "carol",
+      "name": "Carol (matter 002)",
+      "matters": [
+        "M-2024-002"
+      ],
+      "key_sha256": "074e16b18ceae77bd61d64737f7958946ae49a2d5b17a2c74be661ad9145abe8"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+build/
+dist/
+
+# macOS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets and local state: NEVER commit these
+.env
+users.json
+data/*.sqlite
+data/*.db
+*.sqlite
+*.sqlite-journal
+
+# Real client material must never live in this repo
+data/private/
+data/clients/

@@ -1,0 +1,12 @@
+[
+  {"clause_type": "indemnification", "severity": "high",
+   "requirement": "Indemnification for third-party intellectual property claims must be uncapped."},
+  {"clause_type": "term_and_termination", "severity": "medium",
+   "requirement": "Termination for convenience requires at least 60 days' notice."},
+  {"clause_type": "limitation_of_liability", "severity": "high",
+   "requirement": "Cap no lower than 12 months of fees, with carve-outs for gross negligence, willful misconduct and confidentiality breach."},
+  {"clause_type": "assignment_and_change_of_control", "severity": "medium",
+   "requirement": "A change of control should not be deemed an assignment."},
+  {"clause_type": "insurance", "severity": "low",
+   "requirement": "Supplier must maintain professional liability insurance."}
+]
